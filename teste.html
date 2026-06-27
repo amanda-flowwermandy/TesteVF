@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="js/script.js"></script>
+  <link rel="stylesheet" href="css/estilo.css">
+  <title>Teste</title>
+</head>
+
+<body onresize="corFundo()" onload="nomeT();">
+  <p id="subN"></p>
+  <form>
+    <fieldset>
+      <legend>Como você prefere organizar seus estudos?</legend>
+      <br>
+      <label>
+        <input type="radio" name="estudo" value="um">
+        Fazendo exercícios com níveis de dificuldade e resolvendo muitos problemas.
+      </label><br>
+
+      <label>
+        <input type="radio" name="estudo" value="dois">
+        Fazendo resumos bem escritos, com títulos criativos e usando cores para destacar palavras-chave.
+      </label><br>
+
+      <label>
+        <input type="radio" name="estudo" value="tres">
+        Relacionando os conteúdos com acontecimentos atuais e contextos históricos.
+      </label><br>
+
+      <label>
+        <input type="radio" name="estudo" value="quatro">
+        Usando aplicativos, vídeos interativos, simuladores e paltaformas digitais de aprendizagem.
+      </label><br>
+
+      <label>
+        <input type="radio" name="estudo" value="cinco">
+        Desenhando esquemas e fluxogramas.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Em um jogo de tabuleiro ou videogame, você se destaca em:</legend>
+      <br>
+      <label>
+        <input type="radio" name="jogo" value="um">
+        Jogos de estratégia que exigem cálculos de probabilidade.
+      </label><br>
+
+      <label>
+        <input type="radio" name="jogo" value="dois">
+        Jogos com enredo profundo, diálogos bem escritos e narrativas ramificadas.
+      </label><br>
+
+      <label>
+        <input type="radio" name="jogo" value="tres">
+        Jogos de bsimulação social ou construção de civilizações.
+      </label><br>
+
+      <label>
+        <input type="radio" name="jogo" value="quatro">
+        Jogos de lógica, puzzle ou que exigem reflexos e programação de macros.
+      </label><br>
+
+      <label>
+        <input type="radio" name="jogo" value="cinco">
+        Jogos de sobrevivência na natureza, onde é preciso gerenciar recursos biológicos.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Em um trabalho escolar, qual parte você mais gosta de fazer?</legend>
+      <br>
+      <label>
+        <input type="radio" name="trabalho" value="um">
+        Resolver os cálculos, gráficos e tabelas estatísticas de projeto.
+      </label><br>
+
+      <label>
+        <input type="radio" name="trabalho" value="dois">
+        Escrever a introdução, revisar o texto e deixar a apresentação com uma narrativa envolvente.
+      </label><br>
+
+      <label>
+        <input type="radio" name="trabalho" value="tres">
+        Pesquisar o contexto histórico, as causas sociais e as implicações culturais do tema.
+      </label><br>
+
+      <label>
+        <input type="radio" name="trabalho" value="quatro">
+        Programar uma planilha interativa, criar um banco de dados ou desenvolver um site para o trabalho.
+      </label><br>
+
+      <label>
+        <input type="radio" name="trabalho" value="cinco">
+        Coletar amostras, descrever fenômenos naturais e explicar os processos envolvidos.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Qual matéria você tem mais facilidade na escola?</legend>
+      <br>
+      <label>
+        <input type="radio" name="materia" value="um">
+        Matemática e Física.
+      </label><br>
+
+      <label>
+        <input type="radio" name="materia" value="dois">
+        Língua Portuguesa ou Redação.
+      </label><br>
+
+      <label>
+        <input type="radio" name="materia" value="tres">
+        História ou Geografia.
+      </label><br>
+
+      <label>
+        <input type="radio" name="materia" value="quatro">
+        Informática.
+      </label><br>
+
+      <label>
+        <input type="radio" name="materia" value="cinco">
+        Biologia ou Química.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Qual desses projetos extracurriculares você toparia fazer?</legend>
+      <br>
+      <label>
+        <input type="radio" name="pe" value="um">
+        Participar de uma olimpíada de matemática ou um clube de xadrez.
+      </label><br>
+
+      <label>
+        <input type="radio" name="pe" value="dois">
+        Organizar um sarau literário ou um clube do livro.
+      </label><br>
+
+      <label>
+        <input type="radio" name="pe" value="tres">
+        Criar um jornal escolar com foco em política e atualidades.
+      </label><br>
+
+      <label>
+        <input type="radio" name="pe" value="quatro">
+        Montar um laboratório de robótica ou um servidor de jogos na escola.
+      </label><br>
+
+      <label>
+        <input type="radio" name="pe" value="cinco">
+        Cuidar da horta orgânica da escola ou fazer um projeto de reciclagem.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Qual destas atividades você faria com mais entusiamos no seu tempo livre?</legend>
+      <br>
+      <label>
+        <input type="radio" name="atividades" value="um">
+        Resolver um cubo mágico ou jogar Sudoku em níveis avançados.
+      </label><br>
+
+      <label>
+        <input type="radio" name="atividades" value="dois">
+        Escrever críticas de filmes.
+      </label><br>
+
+      <label>
+        <input type="radio" name="atividades" value="tres">
+        Visitar um museu histórico.
+      </label><br>
+
+      <label>
+        <input type="radio" name="atividades" value="quatro">
+        Fazer um curso online de programação.
+      </label><br>
+
+      <label>
+        <input type="radio" name="atividades" value="cinco">
+        Passear em um bosque.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Qual dessas você diria que se encaixa mais como uma de suas habilidades?</legend>
+      <br>
+      <label>
+        <input type="radio" name="habilidades" value="um">
+        Raciocínio lógico e capacidade de resolver problemas complexos.
+      </label><br>
+
+      <label>
+        <input type="radio" name="habilidades" value="dois">
+        Facilidade para se expressar e se comunicar com clareza.
+      </label><br>
+
+      <label>
+        <input type="radio" name="habilidades" value="tres">
+        Observação detalhada de padrões e fenômenos naturais
+      </label><br>
+
+      <label>
+        <input type="radio" name="habilidades" value="quatro">
+        Capacidade de entender o comportamento humano e social
+      </label><br>
+
+      <label>
+        <input type="radio" name="habilidades" value="cinco">
+        Criatividade para criar soluções inovadoras usando tecnologia.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Qual dos tipos de leitura abaixo você prefere?</legend>
+      <br>
+      <label>
+        <input type="radio" name="leitura" value="um">
+        Livros técnicos, manuais de instrução ou artigos científicos.
+      </label><br>
+
+      <label>
+        <input type="radio" name="leitura" value="dois">
+        Romances, poesias e crônicas.
+      </label><br>
+
+      <label>
+        <input type="radio" name="leitura" value="tres">
+        Artigos sobre descobertas científicas, animais e fenômenos naturais.
+      </label><br>
+
+      <label>
+        <input type="radio" name="leitura" value="quatro">
+        Livros sobre história, política, filosofia e questões humanas.
+      </label><br>
+
+      <label>
+        <input type="radio" name="leitura" value="cinco">
+        Conteúdo sobre inovações, gadgets e o mundo digital.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Como você é em um trabalho em equipe?</legend>
+      <label>
+        <input type="radio" name="trabalho" value="um">
+        Estruturo estratégias, faço cálculos e planejo metas.
+      </label><br>
+
+      <label>
+        <input type="radio" name="trabalho" value="dois">
+        Escrevo relatórios e garanto que as ideias sejam bem comunicadas.
+      </label><br>
+
+      <label>
+        <input type="radio" name="trabalho" value="tres">
+        Observo detalhes, analiso dados e levanto hipóteses.
+      </label><br>
+
+      <label>
+        <input type="radio" name="trabalho" value="quatro">
+        Entendo as dinâmicas do grupo e medio conflitos.
+      </label><br>
+
+      <label>
+        <input type="radio" name="trabalho" value="cinco">
+        Crio ferramentas digitais e automatizo processos.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Que tipo de viagem você faria com mais entusiasmo?</legend>
+      <br>
+      <label><input type="radio" name="viagem" value="um"> Visitar centros de pesquisa, observatórios e museus de
+        ciência.
+      </label><br>
+      <label><input type="radio" name="viagem" value="dois"> Fazer roteiros literários e visitar bibliotecas históricas.
+      </label><br>
+      <label><input type="radio" name="viagem" value="tres"> Fazer ecoturismo, visitar parques nacionais e florestas.
+      </label><br>
+      <label>
+        <input type="radio" name="viagem" value="quatro"> Visitar sítios arqueológicos e cidades históricas.
+      </label><br>
+      <label>
+        <input type="radio" name="viagem" value="cinco"> Conhecer centros tecnológicos, empresas de inovação e
+        startups.</label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Qual dessas frases mais combina com você?</legend>
+      <br>
+      <label>
+        <input type="radio" name="frase" value="um"> "Tudo pode ser explicado com números."
+      </label><br>
+      <label>
+        <input type="radio" name="frase" value="dois"> "As palavras têm o poder de mudar o mundo."
+      </label><br>
+      <label>
+        <input type="radio" name="frase" value="tres"> "A natureza é a maior fonte de conhecimento."
+      </label><br>
+      <label>
+        <input type="radio" name="frase" value="quatro"> "O homem é um ser social por natureza."
+      </label><br>
+      <label>
+        <input type="radio" name="frase" value="cinco"> "A inovação é a chave para o futuro."
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Como você aprende melhor um conteúdo novo?</legend>
+      <br>
+      <label>
+        <input type="radio" name="aprender" value="um"> Resolvendo exercícios práticos e testando fórmulas.
+      </label><br>
+      <label>
+        <input type="radio" name="aprender" value="dois"> Lendo e fazendo resumos com minhas próprias palavras.
+      </label><br>
+      <label>
+        <input type="radio" name="aprender" value="tres"> Observando experimentos e fenômenos na prática.
+      </label><br>
+      <label>
+        <input type="radio" name="aprender" value="quatro"> Discutindo o tema com outras pessoas.
+      </label><br>
+      <label>
+        <input type="radio" name="aprender" value="cinco"> Usando aplicativos, vídeos e ferramentas digitais.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Que tipo de professor te inspira mais?</legend>
+      <br>
+      <label>
+        <input type="radio" name="professor" value="um"> Aquele que explica com lógica e clareza.
+      </label><br>
+      <label>
+        <input type="radio" name="professor" value="dois"> Aquele que usa histórias e metáforas.
+      </label><br>
+      <label>
+        <input type="radio" name="professor" value="tres"> Aquele que traz coisas da natureza para a sala de aula.
+      </label><br>
+      <label>
+        <input type="radio" name="professor" value="quatro"> Aquele que relaciona tudo com a vida real.
+      </label><br>
+      <label>
+        <input type="radio" name="professor" value="cinco"> Aquele que usa tecnologia e recursos digitais.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Qual ferramenta você usaria para revisar um conteúdo?</legend>
+      <br>
+      <label>
+        <input type="radio" name="revisao" value="um"> Mapas mentais com fórmulas e equações.
+      </label><br>
+      <label>
+        <input type="radio" name="revisao" value="dois"> Resumos escritos à mão com palavras-chave.
+      </label><br>
+      <label>
+        <input type="radio" name="revisao" value="tres"> Observações em campo e coleta de amostras.
+      </label><br>
+      <label>
+        <input type="radio" name="revisao" value="quatro"> Debates em grupo e entrevistas.
+      </label><br>
+      <label>
+        <input type="radio" name="revisao" value="cinco"> Aplicativos interativos e simuladores digitais.
+      </label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Qual desses valores é mais importante para você?</legend>
+      <br>
+      <label>
+        <input type="radio" name="valor" value="um"> A verdade e a precisão.
+      </label><br>
+      <label>
+        <input type="radio" name="valor" value="dois"> A expressão e a arte.
+      </label><br>
+      <label>
+        <input type="radio" name="valor" value="tres"> O equilíbrio e a preservação.
+      </label><br>
+      <label>
+        <input type="radio" name="valor" value="quatro"> A justiça e a solidariedade.
+      </label><br>
+      <label>
+        <input type="radio" name="valor" value="cinco"> A inovação e o progresso.
+      </label><br>
+    </fieldset>
+
+  </form>
+  <button onclick="salvarERedirecionar()">Enviar respostas</button>
+</body>
+
+</html>

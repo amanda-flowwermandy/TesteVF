@@ -1,0 +1,400 @@
+body{
+    background-color: #8ea1ae;
+}
+#home{
+    background-image: url("../imagens/foto.jpeg");
+    background-size: cover;
+    height: 100vh;
+    border-radius: 6%;
+    position: relative;
+}
+#home h1 {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    color: #E5E9EB;
+    font-size: 80px;
+    margin: 0;
+}
+#home p{
+    position: absolute;
+    top: 35%;
+    left: 53%;
+    color: #E5E9EB;
+    font-size: 20px;
+    margin: 0;
+    background-color: #314B6E;
+    border-radius: 10px;
+    padding: 7px;
+}
+#click{
+    position: absolute;
+    top: 44%;
+    left: 68%;
+    font-size: 20px;
+    color: #314B6E;
+    text-decoration: none;
+    background-color: #E5E9EB;
+    padding: 7px;
+    border-radius: 6px;
+}
+
+header {
+    position: relative;
+    z-index: 1;
+}
+nav{
+    display: flex;
+    justify-content:center;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+nav ul li a {
+    margin: 0 25px;
+    color: #8ea1ae;
+    text-decoration: none;
+    font-size: 20px;
+}
+#ama{
+    margin-right: auto;
+}
+.head{
+    background-color: #e5e9eb;
+    height: 8vh;
+    border-radius: 24px;
+
+}
+h1{
+    text-align: center;
+    color: aliceblue;
+    font-size: 60px;
+    margin-top: 5%;
+}
+h2{
+    text-align: center;
+    color: aliceblue;
+    font-size: 60px;
+    margin-top: 5%;
+}
+.info, .info1, .info2 {
+    height: 20vh;
+    width: 85vw;
+    display: block;
+    margin: auto;
+    font-size: 25px;
+    border-radius: 1rem;
+    margin-bottom:3% ;
+    padding: 10px;
+}
+
+.info {
+    background-color: #314B6E;
+    color: #E5E9EB;
+}
+
+.info1 {
+    background-color: #607EA2;
+    color: #E5E9EB;
+}
+
+.info2 {
+    background-color: #A5B7C9;
+    color: #314B6E;
+}
+.texto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    margin: 0;
+}
+button{
+    display: block;
+    margin: auto;
+    margin-top: 3%;
+    color: #314B6E;
+    width: 20vw;
+    height: 8vh;
+    font-size: 20px;
+    background-color: #E5E9EB;
+    border-radius: 10px;
+}
+#personal{
+    text-align: center;
+    color: #314B6E;
+}
+#sub, #subN{
+    font-size: 26px;
+    text-align: center;
+    color: #E5E9EB;
+}
+#forma{
+   display: block;
+   text-align: center;
+}
+#forma label{
+    color: #314B6E;
+    font-size: 25px;
+}
+#forma input{
+    width: 30vw;
+    height: 6vh;
+    border-color: #E5E9EB;
+    border-radius: 5px;
+    color: #E5E9EB;
+    padding: 1%;
+    background-color: #314B6E;
+    font-size: 18px;
+}
+::placeholder{
+    color: #E5E9EB;
+    font-size: 16px;
+}
+#voltar{
+    text-decoration: none;
+    font-size: 25px;
+    color: #E5E9EB;
+    background-color: #607EA2;
+    padding: 7px;
+    border-radius: 8px;
+}
+fieldset{
+    background-color:#E5E9EB;
+    border-color:#314B6E;
+
+}
+legend{
+    padding-top: 3%;
+    text-align: center;
+    font-size: 19px
+}
+input{
+    margin-bottom: 1.2%;
+}
+label{
+    font-size: 19px;
+}
+.btn-resultado {
+    display: block;      
+    font-size: 26px;    
+    margin-top: 5px;    
+    background-color: #314B6E; 
+    color: #E5E9EB;   
+    width: 24vw;
+    height: 13vh;  
+    border-color: #E5E9EB;
+}
+#h2{
+    text-align: center;
+    color: aliceblue;
+    font-size: 30px;
+    margin-bottom: 4%;
+}
+
+@media screen and (max-width: 1200px) {
+    #home{
+        background-image: url("../imagens/foto.jpeg");
+        background-size: cover;
+        height: 90vh;
+        border-radius: 6%;
+        position: relative;
+    }
+    #home h1 {
+        font-size: 60px;
+        top: 30%;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        width: 90%;
+    }
+
+    #home p {
+        font-size: 20px;
+        top: 45%;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 5px 10px;
+        text-align: center;
+    }
+    #click {
+        position: absolute;
+        top: 62%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 20px;
+        padding: 10px 20px;
+        white-space: nowrap;
+    }
+    .head{
+        background-color: #e5e9eb;
+        height: 8vh;
+        border-radius: 12px;
+    
+    }
+
+     h2 {
+        font-size: 40px;
+        margin-top: 8%;
+    }
+
+    .info, .info1, .info2 {
+        height: auto;
+        width: 90vw;
+        font-size: 22px;
+        padding: 15px;
+        margin-bottom: 5%;
+    }
+    fieldset {
+        display: block; 
+        padding: 10px;
+        margin: 0 5px;
+    }
+    
+    label {
+        display: inline; 
+        margin-right: 20px;
+        font-size: 15px;
+    }
+    
+   input {
+        display: inline;
+        width: auto;
+        margin-right: 5px;
+        margin-bottom: 2%;
+    }
+
+    legend {
+        text-align: left;
+        font-size: 16px;
+        padding-top: 12%;
+    }
+
+    .btn-resultado {
+        width: 40vw;
+        height: 10vh;
+        font-size: 22px;
+    }
+
+    #h2 {
+        font-size: 26px;
+        margin-bottom: 6%;
+    }
+}
+
+@media screen and (max-width: 485px) {
+    #home{
+        background-image: url("../imagens/foto.jpeg");
+        background-size: cover;
+        height: 80vh;
+        border-radius: 6%;
+        position: relative;
+    }
+    #home h1 {
+        font-size: 30px;
+        top: 20%;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        width: 90%;
+    }
+
+    #home p {
+        font-size: 16px;
+        top: 32%;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 5px 10px;
+        text-align: center;
+    }
+    #click {
+        position: absolute;
+        top: 52%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 18px;
+        padding: 10px 20px;
+        white-space: nowrap;
+    }
+    .head{
+        background-color: #e5e9eb;
+        height: 7vh;
+        border-radius: 12px;
+    
+    }
+    nav ul {
+        justify-content: center;
+       
+    }
+
+    nav ul li a {
+        margin: 0 5px;
+        font-size: 13px;
+    }
+    #ama{
+        padding-right: 0;
+    }
+
+    h2 {
+        font-size: 20px;
+        margin-top: 8%;
+    }
+
+    .texto {
+        flex-direction: column;
+        text-align: center;
+        padding: 5px 0;
+    }
+    #personal{
+        text-align: center;
+        color: #314B6E;
+        font-size: 30px ;
+    }
+    #sub{
+        font-size: 18px;
+        text-align: center;
+        color: #E5E9EB;
+    }
+    #forma{
+        display: block;
+        text-align: center;
+    }
+    #forma label{
+        color: #314B6E;
+        font-size: 20px;
+    }
+    #forma input{
+        width: 30vw;
+        height: 4vh;
+        border-color: #E5E9EB;
+        border-radius: 5px;
+        color: #E5E9EB;
+        padding: 1%;
+        background-color: #314B6E;
+    }
+    ::placeholder{
+        color: #E5E9EB;
+        font-size: 14px;
+    }
+    #voltar{
+        text-decoration: none;
+        font-size: 20px;
+        color: #E5E9EB;
+    }
+
+    button {
+        width: 60vw;
+        height: 6vh;
+        font-size: 16px;
+    }
+    .btn-resultado {
+        height: 8vh;
+        font-size: 18px;
+    }
+
+    #title{
+        font-size: 45px;
+    }
+}
